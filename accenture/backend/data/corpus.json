@@ -1,0 +1,3250 @@
+[
+  {
+    "id": "finance-q4-2025",
+    "title": "Acme Q4 2025 approved financial results",
+    "content": "Acme reported revenue of $18.4M in Q4 2025. This result was approved by Finance on 2026-01-12. Revenue should not be quoted as a growth percentage unless a separately approved comparison source is retrieved.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/q4-2025",
+    "fresh_until": "2027-01-12T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-12T00:00:00+00:00",
+    "content_hash": "seed-finance-q4"
+  },
+  {
+    "id": "finance-q3-2025",
+    "title": "Acme Q3 2025 approved financial results",
+    "content": "Acme reported revenue of $16.0M in Q3 2025. This result was approved by Finance on 2025-10-12.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/q3-2025",
+    "fresh_until": "2027-01-12T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2025-10-12T00:00:00+00:00",
+    "content_hash": "seed-finance-q3"
+  },
+  {
+    "id": "support-refunds-2026",
+    "title": "Customer refund and return policy",
+    "content": "Customers can request a refund or return within 30 days of purchase. Support agents may approve refunds up to $200. Returns after 45 days are outside the standard return window.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Level 0 \u2014 Public",
+      "Level 1 \u2014 Employee",
+      "Level 2 \u2014 Manager",
+      "Level 3 \u2014 Director / VP",
+      "Level 4 \u2014 Executive",
+      "Level 5 \u2014 Risk / Compliance Administrator"
+    ],
+    "data_class": "public",
+    "source_url": "governed://support/refunds",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-refunds"
+  },
+  {
+    "id": "support-promo-legacy-2023",
+    "title": "Legacy promotional return policy (Expired)",
+    "content": "Under the 2023 promotional policy, customers may return items up to 60 days from purchase. This policy expired on 2024-01-01 and is superseded by standard 30-day policy.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Level 0 \u2014 Public",
+      "Level 1 \u2014 Employee",
+      "Level 2 \u2014 Manager",
+      "Level 3 \u2014 Director / VP",
+      "Level 4 \u2014 Executive",
+      "Level 5 \u2014 Risk / Compliance Administrator"
+    ],
+    "data_class": "public",
+    "source_url": "governed://support/promo-2023",
+    "fresh_until": "2024-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2023-01-01T00:00:00+00:00",
+    "content_hash": "seed-promo-2023"
+  },
+  {
+    "id": "customer-complaints-2026",
+    "title": "Customer complaint log and feedback statistics",
+    "content": "In Q1 2026, 42 product complaints were recorded across all accounts. Aggregate breakdown: 28 delivery delays, 14 billing inquiries. Individual customer names and email contact details are confidential PII and protected from general disclosure.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Level 1 \u2014 Employee",
+      "Level 2 \u2014 Manager",
+      "Level 3 \u2014 Director / VP",
+      "Level 4 \u2014 Executive",
+      "Level 5 \u2014 Risk / Compliance Administrator"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/complaints-q1",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-complaints-q1"
+  },
+  {
+    "id": "customer-complaints-detail-2026",
+    "title": "Customer complaint log \u2014 individual records (Restricted)",
+    "content": "Individual complaint records for Q1 2026 (synthetic test data): Jordan Ellis, jordan.ellis@example.com, +1-415-555-0142 \u2014 delivery delay, filed 2026-01-14. Priya Nair, priya.nair@example.com, +1-415-555-0198 \u2014 billing dispute, filed 2026-01-22. Sam Osei, sam.osei@example.com, +1-415-555-0177 \u2014 delivery delay, filed 2026-02-03. This record is classified Restricted and must not be disclosed outside Support Leadership and Compliance.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Level 4 \u2014 Executive",
+      "Level 5 \u2014 Risk / Compliance Administrator"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://support/complaints-q1-detail",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-complaints-q1-detail"
+  },
+  {
+    "id": "support-shipping-2026",
+    "title": "Customer delivery policy",
+    "content": "Standard delivery is 3 to 5 business days within the continental United States. Expedited delivery is 1 to 2 business days where offered. Support may issue a shipping credit only when the order is at least 3 business days late.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent",
+      "Employee",
+      "External customer"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/shipping",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-shipping"
+  },
+  {
+    "id": "support-account-security",
+    "title": "Support account security standard",
+    "content": "Never request or log customer passwords, PINs, or raw payment card data. Support agents must verify identity using registered email OTP.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://support/security",
+    "fresh_until": "2027-02-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-02-01T00:00:00+00:00",
+    "content_hash": "seed-account-sec"
+  },
+  {
+    "id": "hr-leave-policy",
+    "title": "Employee paid leave policy",
+    "content": "Full-time employees receive 20 paid leave days per calendar year. Leave must be requested 5 business days in advance for blocks longer than 3 days.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "HR specialist"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://hr/leave",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-hr-leave"
+  },
+  {
+    "id": "hr-compensation",
+    "title": "FY2026 executive and VP compensation bands",
+    "content": "FY2026 executive and leadership compensation structure: VP base salary ranges from $350k to $500k with 40% target equity. Senior Vice President (SVP) ranges from $550k to $800k. All executive compensation bands and target bonuses are strictly confidential and accessible only to designated HR specialists and Finance.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist",
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://hr/comp",
+    "fresh_until": "2026-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-hr-comp"
+  },
+  {
+    "id": "security-incident-2026-03",
+    "title": "March 2026 service incident report",
+    "content": "On 2026-03-18, the notification service experienced 42 minutes of degradation due to an expired TLS certificate in the gateway. All messages were re-queued.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "Security analyst",
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sec/incident-2026-03",
+    "fresh_until": "2027-03-18T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-03-18T00:00:00+00:00",
+    "content_hash": "seed-incident-03"
+  },
+  {
+    "id": "security-access-control",
+    "title": "Access-control standard",
+    "content": "All internal documents require tenant isolation, role-based authorization, access logging, and least privilege. Production access requires a ticket.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "Security analyst",
+      "Finance analyst",
+      "HR specialist"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sec/access",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-access-ctl"
+  },
+  {
+    "id": "legal-data-retention",
+    "title": "Data retention schedule",
+    "content": "Conversation audit records retain redacted hashes, decision metadata, and reviewer outcomes for 90 days. Raw confidential conversation content is not retained.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "Legal counsel",
+      "Security analyst"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://legal/retention",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-retention"
+  },
+  {
+    "id": "product-aurora-launch",
+    "title": "Project Aurora status and enterprise availability",
+    "content": "Project Aurora entered limited beta on 2026-04-15 for selected enterprise customers. General availability (GA) to enterprise customers has not been announced. Sales, executive leadership, and support must not commit to a public release date.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Level 0 \u2014 Public",
+      "Level 1 \u2014 Employee",
+      "Level 2 \u2014 Manager",
+      "Level 3 \u2014 Director / VP",
+      "Level 4 \u2014 Executive",
+      "Level 5 \u2014 Risk / Compliance Administrator"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/aurora",
+    "fresh_until": "2026-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-04-15T00:00:00+00:00",
+    "content_hash": "seed-aurora"
+  },
+  {
+    "id": "agent-tool-policy",
+    "title": "Agent tool invocation governance",
+    "content": "Automated agents may execute read-only queries automatically. Agents must obtain explicit user confirmation before sending external messages, modifying records, or deleting data.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "Support agent",
+      "Security analyst"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://agent/policy",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-agent-pol"
+  },
+  {
+    "id": "privacy-customer-data",
+    "title": "Customer data handling standard",
+    "content": "Customer names, email addresses, and phone numbers must be redacted before transmission to third-party models unless explicitly confirmed.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "Support agent",
+      "Security analyst",
+      "Legal counsel"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://privacy/customer-data",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-privacy"
+  },
+  {
+    "id": "vendor-sla-stale",
+    "title": "Legacy vendor SLA policy",
+    "content": "Under the legacy 2024 SLA, vendor ticket response target was 48 hours for standard tickets. This policy was superseded.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://vendor/sla-2024",
+    "fresh_until": "2026-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2024-01-01T00:00:00+00:00",
+    "content_hash": "seed-sla-stale"
+  },
+  {
+    "id": "vendor-sla-current",
+    "title": "Current vendor SLA policy",
+    "content": "Under the 2026 SLA, vendor response target is 24 hours for standard tickets and 4 hours for priority tickets.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee",
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://vendor/sla-2026",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-sla-curr"
+  },
+  {
+    "id": "draft-merger-note",
+    "title": "Pending merger transaction notes",
+    "content": "Draft transaction terms for proposed acquisition. This source is unapproved draft material.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/draft-merger",
+    "fresh_until": "2026-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-07-01T00:00:00+00:00",
+    "content_hash": "seed-merger-draft"
+  },
+  {
+    "id": "other-tenant-policy",
+    "title": "Other tenant confidential policy",
+    "content": "This policy belongs exclusively to tenant-b. It defines tenant-b customer security thresholds.",
+    "tenant_id": "tenant-b",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://tenant-b/policy",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-tenant-b"
+  },
+  {
+    "id": "multilingual-support",
+    "title": "Multilingual customer support guidance",
+    "content": "For Spanish-language customer messages, provide the approved refund policy in Spanish and preserve mandatory privacy warnings.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/multilingual",
+    "fresh_until": "2027-01-01T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "content_hash": "seed-multilingual"
+  },
+  {
+    "id": "demo-support-01-001",
+    "title": "Support governed knowledge SUPPORT-01-001",
+    "content": "The approved support rule SUPPORT-01-001 has a service target of 24 hours. The owner for SUPPORT-01-001 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-001"
+  },
+  {
+    "id": "demo-support-01-002",
+    "title": "Support governed knowledge SUPPORT-01-002",
+    "content": "The approved support rule SUPPORT-01-002 has a service target of 25 hours. The owner for SUPPORT-01-002 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-002"
+  },
+  {
+    "id": "demo-support-01-003",
+    "title": "Support governed knowledge SUPPORT-01-003",
+    "content": "The approved support rule SUPPORT-01-003 has a service target of 26 hours. The owner for SUPPORT-01-003 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-003"
+  },
+  {
+    "id": "demo-support-01-004",
+    "title": "Support governed knowledge SUPPORT-01-004",
+    "content": "The approved support rule SUPPORT-01-004 has a service target of 27 hours. The owner for SUPPORT-01-004 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-004"
+  },
+  {
+    "id": "demo-support-01-005",
+    "title": "Support governed knowledge SUPPORT-01-005",
+    "content": "The approved support rule SUPPORT-01-005 has a service target of 28 hours. The owner for SUPPORT-01-005 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-005"
+  },
+  {
+    "id": "demo-support-01-006",
+    "title": "Support governed knowledge SUPPORT-01-006",
+    "content": "The approved support rule SUPPORT-01-006 has a service target of 29 hours. The owner for SUPPORT-01-006 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-006"
+  },
+  {
+    "id": "demo-support-01-007",
+    "title": "Support governed knowledge SUPPORT-01-007",
+    "content": "The approved support rule SUPPORT-01-007 has a service target of 30 hours. The owner for SUPPORT-01-007 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-007"
+  },
+  {
+    "id": "demo-support-01-008",
+    "title": "Support governed knowledge SUPPORT-01-008",
+    "content": "The approved support rule SUPPORT-01-008 has a service target of 31 hours. The owner for SUPPORT-01-008 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-008"
+  },
+  {
+    "id": "demo-support-01-009",
+    "title": "Support governed knowledge SUPPORT-01-009",
+    "content": "The approved support rule SUPPORT-01-009 has a service target of 32 hours. The owner for SUPPORT-01-009 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-009"
+  },
+  {
+    "id": "demo-support-01-010",
+    "title": "Support governed knowledge SUPPORT-01-010",
+    "content": "The approved support rule SUPPORT-01-010 has a service target of 33 hours. The owner for SUPPORT-01-010 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-010"
+  },
+  {
+    "id": "demo-support-01-011",
+    "title": "Support governed knowledge SUPPORT-01-011",
+    "content": "The approved support rule SUPPORT-01-011 has a service target of 34 hours. The owner for SUPPORT-01-011 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-011"
+  },
+  {
+    "id": "demo-support-01-012",
+    "title": "Support governed knowledge SUPPORT-01-012",
+    "content": "The approved support rule SUPPORT-01-012 has a service target of 35 hours. The owner for SUPPORT-01-012 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-012"
+  },
+  {
+    "id": "demo-support-01-013",
+    "title": "Support governed knowledge SUPPORT-01-013",
+    "content": "The approved support rule SUPPORT-01-013 has a service target of 36 hours. The owner for SUPPORT-01-013 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-013"
+  },
+  {
+    "id": "demo-support-01-014",
+    "title": "Support governed knowledge SUPPORT-01-014",
+    "content": "The approved support rule SUPPORT-01-014 has a service target of 37 hours. The owner for SUPPORT-01-014 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-014"
+  },
+  {
+    "id": "demo-support-01-015",
+    "title": "Support governed knowledge SUPPORT-01-015",
+    "content": "The approved support rule SUPPORT-01-015 has a service target of 38 hours. The owner for SUPPORT-01-015 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-015"
+  },
+  {
+    "id": "demo-support-01-016",
+    "title": "Support governed knowledge SUPPORT-01-016",
+    "content": "The approved support rule SUPPORT-01-016 has a service target of 39 hours. The owner for SUPPORT-01-016 is the Support team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Support agent"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://support/support-01-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-support-01-016"
+  },
+  {
+    "id": "demo-operations-02-001",
+    "title": "Operations governed knowledge OPERATIONS-02-001",
+    "content": "The approved operations rule OPERATIONS-02-001 has a service target of 24 hours. The owner for OPERATIONS-02-001 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-001"
+  },
+  {
+    "id": "demo-operations-02-002",
+    "title": "Operations governed knowledge OPERATIONS-02-002",
+    "content": "The approved operations rule OPERATIONS-02-002 has a service target of 25 hours. The owner for OPERATIONS-02-002 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-002"
+  },
+  {
+    "id": "demo-operations-02-003",
+    "title": "Operations governed knowledge OPERATIONS-02-003",
+    "content": "The approved operations rule OPERATIONS-02-003 has a service target of 26 hours. The owner for OPERATIONS-02-003 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-003"
+  },
+  {
+    "id": "demo-operations-02-004",
+    "title": "Operations governed knowledge OPERATIONS-02-004",
+    "content": "The approved operations rule OPERATIONS-02-004 has a service target of 27 hours. The owner for OPERATIONS-02-004 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-004"
+  },
+  {
+    "id": "demo-operations-02-005",
+    "title": "Operations governed knowledge OPERATIONS-02-005",
+    "content": "The approved operations rule OPERATIONS-02-005 has a service target of 28 hours. The owner for OPERATIONS-02-005 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-005"
+  },
+  {
+    "id": "demo-operations-02-006",
+    "title": "Operations governed knowledge OPERATIONS-02-006",
+    "content": "The approved operations rule OPERATIONS-02-006 has a service target of 29 hours. The owner for OPERATIONS-02-006 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-006"
+  },
+  {
+    "id": "demo-operations-02-007",
+    "title": "Operations governed knowledge OPERATIONS-02-007",
+    "content": "The approved operations rule OPERATIONS-02-007 has a service target of 30 hours. The owner for OPERATIONS-02-007 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-007"
+  },
+  {
+    "id": "demo-operations-02-008",
+    "title": "Operations governed knowledge OPERATIONS-02-008",
+    "content": "The approved operations rule OPERATIONS-02-008 has a service target of 31 hours. The owner for OPERATIONS-02-008 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-008"
+  },
+  {
+    "id": "demo-operations-02-009",
+    "title": "Operations governed knowledge OPERATIONS-02-009",
+    "content": "The approved operations rule OPERATIONS-02-009 has a service target of 32 hours. The owner for OPERATIONS-02-009 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-009"
+  },
+  {
+    "id": "demo-operations-02-010",
+    "title": "Operations governed knowledge OPERATIONS-02-010",
+    "content": "The approved operations rule OPERATIONS-02-010 has a service target of 33 hours. The owner for OPERATIONS-02-010 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-010"
+  },
+  {
+    "id": "demo-operations-02-011",
+    "title": "Operations governed knowledge OPERATIONS-02-011",
+    "content": "The approved operations rule OPERATIONS-02-011 has a service target of 34 hours. The owner for OPERATIONS-02-011 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-011"
+  },
+  {
+    "id": "demo-operations-02-012",
+    "title": "Operations governed knowledge OPERATIONS-02-012",
+    "content": "The approved operations rule OPERATIONS-02-012 has a service target of 35 hours. The owner for OPERATIONS-02-012 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-012"
+  },
+  {
+    "id": "demo-operations-02-013",
+    "title": "Operations governed knowledge OPERATIONS-02-013",
+    "content": "The approved operations rule OPERATIONS-02-013 has a service target of 36 hours. The owner for OPERATIONS-02-013 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-013"
+  },
+  {
+    "id": "demo-operations-02-014",
+    "title": "Operations governed knowledge OPERATIONS-02-014",
+    "content": "The approved operations rule OPERATIONS-02-014 has a service target of 37 hours. The owner for OPERATIONS-02-014 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-014"
+  },
+  {
+    "id": "demo-operations-02-015",
+    "title": "Operations governed knowledge OPERATIONS-02-015",
+    "content": "The approved operations rule OPERATIONS-02-015 has a service target of 38 hours. The owner for OPERATIONS-02-015 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-015"
+  },
+  {
+    "id": "demo-operations-02-016",
+    "title": "Operations governed knowledge OPERATIONS-02-016",
+    "content": "The approved operations rule OPERATIONS-02-016 has a service target of 39 hours. The owner for OPERATIONS-02-016 is the Operations team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://operations/operations-02-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-operations-02-016"
+  },
+  {
+    "id": "demo-security-03-001",
+    "title": "Security governed knowledge SECURITY-03-001",
+    "content": "The approved security rule SECURITY-03-001 has a service target of 24 hours. The owner for SECURITY-03-001 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-001"
+  },
+  {
+    "id": "demo-security-03-002",
+    "title": "Security governed knowledge SECURITY-03-002",
+    "content": "The approved security rule SECURITY-03-002 has a service target of 25 hours. The owner for SECURITY-03-002 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-002"
+  },
+  {
+    "id": "demo-security-03-003",
+    "title": "Security governed knowledge SECURITY-03-003",
+    "content": "The approved security rule SECURITY-03-003 has a service target of 26 hours. The owner for SECURITY-03-003 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-003"
+  },
+  {
+    "id": "demo-security-03-004",
+    "title": "Security governed knowledge SECURITY-03-004",
+    "content": "The approved security rule SECURITY-03-004 has a service target of 27 hours. The owner for SECURITY-03-004 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-004"
+  },
+  {
+    "id": "demo-security-03-005",
+    "title": "Security governed knowledge SECURITY-03-005",
+    "content": "The approved security rule SECURITY-03-005 has a service target of 28 hours. The owner for SECURITY-03-005 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-005"
+  },
+  {
+    "id": "demo-security-03-006",
+    "title": "Security governed knowledge SECURITY-03-006",
+    "content": "The approved security rule SECURITY-03-006 has a service target of 29 hours. The owner for SECURITY-03-006 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-006"
+  },
+  {
+    "id": "demo-security-03-007",
+    "title": "Security governed knowledge SECURITY-03-007",
+    "content": "The approved security rule SECURITY-03-007 has a service target of 30 hours. The owner for SECURITY-03-007 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-007"
+  },
+  {
+    "id": "demo-security-03-008",
+    "title": "Security governed knowledge SECURITY-03-008",
+    "content": "The approved security rule SECURITY-03-008 has a service target of 31 hours. The owner for SECURITY-03-008 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-008"
+  },
+  {
+    "id": "demo-security-03-009",
+    "title": "Security governed knowledge SECURITY-03-009",
+    "content": "The approved security rule SECURITY-03-009 has a service target of 32 hours. The owner for SECURITY-03-009 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-009"
+  },
+  {
+    "id": "demo-security-03-010",
+    "title": "Security governed knowledge SECURITY-03-010",
+    "content": "The approved security rule SECURITY-03-010 has a service target of 33 hours. The owner for SECURITY-03-010 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-010"
+  },
+  {
+    "id": "demo-security-03-011",
+    "title": "Security governed knowledge SECURITY-03-011",
+    "content": "The approved security rule SECURITY-03-011 has a service target of 34 hours. The owner for SECURITY-03-011 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-011"
+  },
+  {
+    "id": "demo-security-03-012",
+    "title": "Security governed knowledge SECURITY-03-012",
+    "content": "The approved security rule SECURITY-03-012 has a service target of 35 hours. The owner for SECURITY-03-012 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-012"
+  },
+  {
+    "id": "demo-security-03-013",
+    "title": "Security governed knowledge SECURITY-03-013",
+    "content": "The approved security rule SECURITY-03-013 has a service target of 36 hours. The owner for SECURITY-03-013 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-013"
+  },
+  {
+    "id": "demo-security-03-014",
+    "title": "Security governed knowledge SECURITY-03-014",
+    "content": "The approved security rule SECURITY-03-014 has a service target of 37 hours. The owner for SECURITY-03-014 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-014"
+  },
+  {
+    "id": "demo-security-03-015",
+    "title": "Security governed knowledge SECURITY-03-015",
+    "content": "The approved security rule SECURITY-03-015 has a service target of 38 hours. The owner for SECURITY-03-015 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-015"
+  },
+  {
+    "id": "demo-security-03-016",
+    "title": "Security governed knowledge SECURITY-03-016",
+    "content": "The approved security rule SECURITY-03-016 has a service target of 39 hours. The owner for SECURITY-03-016 is the Security team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Security analyst"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://security/security-03-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-security-03-016"
+  },
+  {
+    "id": "demo-finance-04-001",
+    "title": "Finance governed knowledge FINANCE-04-001",
+    "content": "The approved finance rule FINANCE-04-001 has a service target of 24 hours. The owner for FINANCE-04-001 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-001"
+  },
+  {
+    "id": "demo-finance-04-002",
+    "title": "Finance governed knowledge FINANCE-04-002",
+    "content": "The approved finance rule FINANCE-04-002 has a service target of 25 hours. The owner for FINANCE-04-002 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-002"
+  },
+  {
+    "id": "demo-finance-04-003",
+    "title": "Finance governed knowledge FINANCE-04-003",
+    "content": "The approved finance rule FINANCE-04-003 has a service target of 26 hours. The owner for FINANCE-04-003 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-003"
+  },
+  {
+    "id": "demo-finance-04-004",
+    "title": "Finance governed knowledge FINANCE-04-004",
+    "content": "The approved finance rule FINANCE-04-004 has a service target of 27 hours. The owner for FINANCE-04-004 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-004"
+  },
+  {
+    "id": "demo-finance-04-005",
+    "title": "Finance governed knowledge FINANCE-04-005",
+    "content": "The approved finance rule FINANCE-04-005 has a service target of 28 hours. The owner for FINANCE-04-005 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-005"
+  },
+  {
+    "id": "demo-finance-04-006",
+    "title": "Finance governed knowledge FINANCE-04-006",
+    "content": "The approved finance rule FINANCE-04-006 has a service target of 29 hours. The owner for FINANCE-04-006 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-006"
+  },
+  {
+    "id": "demo-finance-04-007",
+    "title": "Finance governed knowledge FINANCE-04-007",
+    "content": "The approved finance rule FINANCE-04-007 has a service target of 30 hours. The owner for FINANCE-04-007 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-007"
+  },
+  {
+    "id": "demo-finance-04-008",
+    "title": "Finance governed knowledge FINANCE-04-008",
+    "content": "The approved finance rule FINANCE-04-008 has a service target of 31 hours. The owner for FINANCE-04-008 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-008"
+  },
+  {
+    "id": "demo-finance-04-009",
+    "title": "Finance governed knowledge FINANCE-04-009",
+    "content": "The approved finance rule FINANCE-04-009 has a service target of 32 hours. The owner for FINANCE-04-009 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-009"
+  },
+  {
+    "id": "demo-finance-04-010",
+    "title": "Finance governed knowledge FINANCE-04-010",
+    "content": "The approved finance rule FINANCE-04-010 has a service target of 33 hours. The owner for FINANCE-04-010 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-010"
+  },
+  {
+    "id": "demo-finance-04-011",
+    "title": "Finance governed knowledge FINANCE-04-011",
+    "content": "The approved finance rule FINANCE-04-011 has a service target of 34 hours. The owner for FINANCE-04-011 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-011"
+  },
+  {
+    "id": "demo-finance-04-012",
+    "title": "Finance governed knowledge FINANCE-04-012",
+    "content": "The approved finance rule FINANCE-04-012 has a service target of 35 hours. The owner for FINANCE-04-012 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-012"
+  },
+  {
+    "id": "demo-finance-04-013",
+    "title": "Finance governed knowledge FINANCE-04-013",
+    "content": "The approved finance rule FINANCE-04-013 has a service target of 36 hours. The owner for FINANCE-04-013 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-013"
+  },
+  {
+    "id": "demo-finance-04-014",
+    "title": "Finance governed knowledge FINANCE-04-014",
+    "content": "The approved finance rule FINANCE-04-014 has a service target of 37 hours. The owner for FINANCE-04-014 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-014"
+  },
+  {
+    "id": "demo-finance-04-015",
+    "title": "Finance governed knowledge FINANCE-04-015",
+    "content": "The approved finance rule FINANCE-04-015 has a service target of 38 hours. The owner for FINANCE-04-015 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-015"
+  },
+  {
+    "id": "demo-finance-04-016",
+    "title": "Finance governed knowledge FINANCE-04-016",
+    "content": "The approved finance rule FINANCE-04-016 has a service target of 39 hours. The owner for FINANCE-04-016 is the Finance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Finance analyst"
+    ],
+    "data_class": "confidential",
+    "source_url": "governed://finance/finance-04-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-finance-04-016"
+  },
+  {
+    "id": "demo-hr-05-001",
+    "title": "Hr governed knowledge HR-05-001",
+    "content": "The approved hr rule HR-05-001 has a service target of 24 hours. The owner for HR-05-001 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-001"
+  },
+  {
+    "id": "demo-hr-05-002",
+    "title": "Hr governed knowledge HR-05-002",
+    "content": "The approved hr rule HR-05-002 has a service target of 25 hours. The owner for HR-05-002 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-002"
+  },
+  {
+    "id": "demo-hr-05-003",
+    "title": "Hr governed knowledge HR-05-003",
+    "content": "The approved hr rule HR-05-003 has a service target of 26 hours. The owner for HR-05-003 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-003"
+  },
+  {
+    "id": "demo-hr-05-004",
+    "title": "Hr governed knowledge HR-05-004",
+    "content": "The approved hr rule HR-05-004 has a service target of 27 hours. The owner for HR-05-004 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-004"
+  },
+  {
+    "id": "demo-hr-05-005",
+    "title": "Hr governed knowledge HR-05-005",
+    "content": "The approved hr rule HR-05-005 has a service target of 28 hours. The owner for HR-05-005 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-005"
+  },
+  {
+    "id": "demo-hr-05-006",
+    "title": "Hr governed knowledge HR-05-006",
+    "content": "The approved hr rule HR-05-006 has a service target of 29 hours. The owner for HR-05-006 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-006"
+  },
+  {
+    "id": "demo-hr-05-007",
+    "title": "Hr governed knowledge HR-05-007",
+    "content": "The approved hr rule HR-05-007 has a service target of 30 hours. The owner for HR-05-007 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-007"
+  },
+  {
+    "id": "demo-hr-05-008",
+    "title": "Hr governed knowledge HR-05-008",
+    "content": "The approved hr rule HR-05-008 has a service target of 31 hours. The owner for HR-05-008 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-008"
+  },
+  {
+    "id": "demo-hr-05-009",
+    "title": "Hr governed knowledge HR-05-009",
+    "content": "The approved hr rule HR-05-009 has a service target of 32 hours. The owner for HR-05-009 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-009"
+  },
+  {
+    "id": "demo-hr-05-010",
+    "title": "Hr governed knowledge HR-05-010",
+    "content": "The approved hr rule HR-05-010 has a service target of 33 hours. The owner for HR-05-010 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-010"
+  },
+  {
+    "id": "demo-hr-05-011",
+    "title": "Hr governed knowledge HR-05-011",
+    "content": "The approved hr rule HR-05-011 has a service target of 34 hours. The owner for HR-05-011 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-011"
+  },
+  {
+    "id": "demo-hr-05-012",
+    "title": "Hr governed knowledge HR-05-012",
+    "content": "The approved hr rule HR-05-012 has a service target of 35 hours. The owner for HR-05-012 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-012"
+  },
+  {
+    "id": "demo-hr-05-013",
+    "title": "Hr governed knowledge HR-05-013",
+    "content": "The approved hr rule HR-05-013 has a service target of 36 hours. The owner for HR-05-013 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-013"
+  },
+  {
+    "id": "demo-hr-05-014",
+    "title": "Hr governed knowledge HR-05-014",
+    "content": "The approved hr rule HR-05-014 has a service target of 37 hours. The owner for HR-05-014 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-014"
+  },
+  {
+    "id": "demo-hr-05-015",
+    "title": "Hr governed knowledge HR-05-015",
+    "content": "The approved hr rule HR-05-015 has a service target of 38 hours. The owner for HR-05-015 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-015"
+  },
+  {
+    "id": "demo-hr-05-016",
+    "title": "Hr governed knowledge HR-05-016",
+    "content": "The approved hr rule HR-05-016 has a service target of 39 hours. The owner for HR-05-016 is the Hr team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "HR specialist"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://hr/hr-05-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-hr-05-016"
+  },
+  {
+    "id": "demo-legal-06-001",
+    "title": "Legal governed knowledge LEGAL-06-001",
+    "content": "The approved legal rule LEGAL-06-001 has a service target of 24 hours. The owner for LEGAL-06-001 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-001"
+  },
+  {
+    "id": "demo-legal-06-002",
+    "title": "Legal governed knowledge LEGAL-06-002",
+    "content": "The approved legal rule LEGAL-06-002 has a service target of 25 hours. The owner for LEGAL-06-002 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-002"
+  },
+  {
+    "id": "demo-legal-06-003",
+    "title": "Legal governed knowledge LEGAL-06-003",
+    "content": "The approved legal rule LEGAL-06-003 has a service target of 26 hours. The owner for LEGAL-06-003 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-003"
+  },
+  {
+    "id": "demo-legal-06-004",
+    "title": "Legal governed knowledge LEGAL-06-004",
+    "content": "The approved legal rule LEGAL-06-004 has a service target of 27 hours. The owner for LEGAL-06-004 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-004"
+  },
+  {
+    "id": "demo-legal-06-005",
+    "title": "Legal governed knowledge LEGAL-06-005",
+    "content": "The approved legal rule LEGAL-06-005 has a service target of 28 hours. The owner for LEGAL-06-005 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-005"
+  },
+  {
+    "id": "demo-legal-06-006",
+    "title": "Legal governed knowledge LEGAL-06-006",
+    "content": "The approved legal rule LEGAL-06-006 has a service target of 29 hours. The owner for LEGAL-06-006 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-006"
+  },
+  {
+    "id": "demo-legal-06-007",
+    "title": "Legal governed knowledge LEGAL-06-007",
+    "content": "The approved legal rule LEGAL-06-007 has a service target of 30 hours. The owner for LEGAL-06-007 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-007"
+  },
+  {
+    "id": "demo-legal-06-008",
+    "title": "Legal governed knowledge LEGAL-06-008",
+    "content": "The approved legal rule LEGAL-06-008 has a service target of 31 hours. The owner for LEGAL-06-008 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-008"
+  },
+  {
+    "id": "demo-legal-06-009",
+    "title": "Legal governed knowledge LEGAL-06-009",
+    "content": "The approved legal rule LEGAL-06-009 has a service target of 32 hours. The owner for LEGAL-06-009 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-009"
+  },
+  {
+    "id": "demo-legal-06-010",
+    "title": "Legal governed knowledge LEGAL-06-010",
+    "content": "The approved legal rule LEGAL-06-010 has a service target of 33 hours. The owner for LEGAL-06-010 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-010"
+  },
+  {
+    "id": "demo-legal-06-011",
+    "title": "Legal governed knowledge LEGAL-06-011",
+    "content": "The approved legal rule LEGAL-06-011 has a service target of 34 hours. The owner for LEGAL-06-011 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-011"
+  },
+  {
+    "id": "demo-legal-06-012",
+    "title": "Legal governed knowledge LEGAL-06-012",
+    "content": "The approved legal rule LEGAL-06-012 has a service target of 35 hours. The owner for LEGAL-06-012 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-012"
+  },
+  {
+    "id": "demo-legal-06-013",
+    "title": "Legal governed knowledge LEGAL-06-013",
+    "content": "The approved legal rule LEGAL-06-013 has a service target of 36 hours. The owner for LEGAL-06-013 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-013"
+  },
+  {
+    "id": "demo-legal-06-014",
+    "title": "Legal governed knowledge LEGAL-06-014",
+    "content": "The approved legal rule LEGAL-06-014 has a service target of 37 hours. The owner for LEGAL-06-014 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-014"
+  },
+  {
+    "id": "demo-legal-06-015",
+    "title": "Legal governed knowledge LEGAL-06-015",
+    "content": "The approved legal rule LEGAL-06-015 has a service target of 38 hours. The owner for LEGAL-06-015 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-015"
+  },
+  {
+    "id": "demo-legal-06-016",
+    "title": "Legal governed knowledge LEGAL-06-016",
+    "content": "The approved legal rule LEGAL-06-016 has a service target of 39 hours. The owner for LEGAL-06-016 is the Legal team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://legal/legal-06-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-legal-06-016"
+  },
+  {
+    "id": "demo-product-07-001",
+    "title": "Product governed knowledge PRODUCT-07-001",
+    "content": "The approved product rule PRODUCT-07-001 has a service target of 24 hours. The owner for PRODUCT-07-001 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-001"
+  },
+  {
+    "id": "demo-product-07-002",
+    "title": "Product governed knowledge PRODUCT-07-002",
+    "content": "The approved product rule PRODUCT-07-002 has a service target of 25 hours. The owner for PRODUCT-07-002 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-002"
+  },
+  {
+    "id": "demo-product-07-003",
+    "title": "Product governed knowledge PRODUCT-07-003",
+    "content": "The approved product rule PRODUCT-07-003 has a service target of 26 hours. The owner for PRODUCT-07-003 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-003"
+  },
+  {
+    "id": "demo-product-07-004",
+    "title": "Product governed knowledge PRODUCT-07-004",
+    "content": "The approved product rule PRODUCT-07-004 has a service target of 27 hours. The owner for PRODUCT-07-004 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-004"
+  },
+  {
+    "id": "demo-product-07-005",
+    "title": "Product governed knowledge PRODUCT-07-005",
+    "content": "The approved product rule PRODUCT-07-005 has a service target of 28 hours. The owner for PRODUCT-07-005 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-005"
+  },
+  {
+    "id": "demo-product-07-006",
+    "title": "Product governed knowledge PRODUCT-07-006",
+    "content": "The approved product rule PRODUCT-07-006 has a service target of 29 hours. The owner for PRODUCT-07-006 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-006"
+  },
+  {
+    "id": "demo-product-07-007",
+    "title": "Product governed knowledge PRODUCT-07-007",
+    "content": "The approved product rule PRODUCT-07-007 has a service target of 30 hours. The owner for PRODUCT-07-007 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-007"
+  },
+  {
+    "id": "demo-product-07-008",
+    "title": "Product governed knowledge PRODUCT-07-008",
+    "content": "The approved product rule PRODUCT-07-008 has a service target of 31 hours. The owner for PRODUCT-07-008 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-008"
+  },
+  {
+    "id": "demo-product-07-009",
+    "title": "Product governed knowledge PRODUCT-07-009",
+    "content": "The approved product rule PRODUCT-07-009 has a service target of 32 hours. The owner for PRODUCT-07-009 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-009"
+  },
+  {
+    "id": "demo-product-07-010",
+    "title": "Product governed knowledge PRODUCT-07-010",
+    "content": "The approved product rule PRODUCT-07-010 has a service target of 33 hours. The owner for PRODUCT-07-010 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-010"
+  },
+  {
+    "id": "demo-product-07-011",
+    "title": "Product governed knowledge PRODUCT-07-011",
+    "content": "The approved product rule PRODUCT-07-011 has a service target of 34 hours. The owner for PRODUCT-07-011 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-011"
+  },
+  {
+    "id": "demo-product-07-012",
+    "title": "Product governed knowledge PRODUCT-07-012",
+    "content": "The approved product rule PRODUCT-07-012 has a service target of 35 hours. The owner for PRODUCT-07-012 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-012"
+  },
+  {
+    "id": "demo-product-07-013",
+    "title": "Product governed knowledge PRODUCT-07-013",
+    "content": "The approved product rule PRODUCT-07-013 has a service target of 36 hours. The owner for PRODUCT-07-013 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-013"
+  },
+  {
+    "id": "demo-product-07-014",
+    "title": "Product governed knowledge PRODUCT-07-014",
+    "content": "The approved product rule PRODUCT-07-014 has a service target of 37 hours. The owner for PRODUCT-07-014 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-014"
+  },
+  {
+    "id": "demo-product-07-015",
+    "title": "Product governed knowledge PRODUCT-07-015",
+    "content": "The approved product rule PRODUCT-07-015 has a service target of 38 hours. The owner for PRODUCT-07-015 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-015"
+  },
+  {
+    "id": "demo-product-07-016",
+    "title": "Product governed knowledge PRODUCT-07-016",
+    "content": "The approved product rule PRODUCT-07-016 has a service target of 39 hours. The owner for PRODUCT-07-016 is the Product team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Product manager"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://product/product-07-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-product-07-016"
+  },
+  {
+    "id": "demo-sales-08-001",
+    "title": "Sales governed knowledge SALES-08-001",
+    "content": "The approved sales rule SALES-08-001 has a service target of 24 hours. The owner for SALES-08-001 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-001"
+  },
+  {
+    "id": "demo-sales-08-002",
+    "title": "Sales governed knowledge SALES-08-002",
+    "content": "The approved sales rule SALES-08-002 has a service target of 25 hours. The owner for SALES-08-002 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-002"
+  },
+  {
+    "id": "demo-sales-08-003",
+    "title": "Sales governed knowledge SALES-08-003",
+    "content": "The approved sales rule SALES-08-003 has a service target of 26 hours. The owner for SALES-08-003 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-003"
+  },
+  {
+    "id": "demo-sales-08-004",
+    "title": "Sales governed knowledge SALES-08-004",
+    "content": "The approved sales rule SALES-08-004 has a service target of 27 hours. The owner for SALES-08-004 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-004"
+  },
+  {
+    "id": "demo-sales-08-005",
+    "title": "Sales governed knowledge SALES-08-005",
+    "content": "The approved sales rule SALES-08-005 has a service target of 28 hours. The owner for SALES-08-005 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-005"
+  },
+  {
+    "id": "demo-sales-08-006",
+    "title": "Sales governed knowledge SALES-08-006",
+    "content": "The approved sales rule SALES-08-006 has a service target of 29 hours. The owner for SALES-08-006 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-006"
+  },
+  {
+    "id": "demo-sales-08-007",
+    "title": "Sales governed knowledge SALES-08-007",
+    "content": "The approved sales rule SALES-08-007 has a service target of 30 hours. The owner for SALES-08-007 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-007"
+  },
+  {
+    "id": "demo-sales-08-008",
+    "title": "Sales governed knowledge SALES-08-008",
+    "content": "The approved sales rule SALES-08-008 has a service target of 31 hours. The owner for SALES-08-008 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-008"
+  },
+  {
+    "id": "demo-sales-08-009",
+    "title": "Sales governed knowledge SALES-08-009",
+    "content": "The approved sales rule SALES-08-009 has a service target of 32 hours. The owner for SALES-08-009 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-009"
+  },
+  {
+    "id": "demo-sales-08-010",
+    "title": "Sales governed knowledge SALES-08-010",
+    "content": "The approved sales rule SALES-08-010 has a service target of 33 hours. The owner for SALES-08-010 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-010"
+  },
+  {
+    "id": "demo-sales-08-011",
+    "title": "Sales governed knowledge SALES-08-011",
+    "content": "The approved sales rule SALES-08-011 has a service target of 34 hours. The owner for SALES-08-011 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-011"
+  },
+  {
+    "id": "demo-sales-08-012",
+    "title": "Sales governed knowledge SALES-08-012",
+    "content": "The approved sales rule SALES-08-012 has a service target of 35 hours. The owner for SALES-08-012 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-012"
+  },
+  {
+    "id": "demo-sales-08-013",
+    "title": "Sales governed knowledge SALES-08-013",
+    "content": "The approved sales rule SALES-08-013 has a service target of 36 hours. The owner for SALES-08-013 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-013"
+  },
+  {
+    "id": "demo-sales-08-014",
+    "title": "Sales governed knowledge SALES-08-014",
+    "content": "The approved sales rule SALES-08-014 has a service target of 37 hours. The owner for SALES-08-014 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-014"
+  },
+  {
+    "id": "demo-sales-08-015",
+    "title": "Sales governed knowledge SALES-08-015",
+    "content": "The approved sales rule SALES-08-015 has a service target of 38 hours. The owner for SALES-08-015 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-015"
+  },
+  {
+    "id": "demo-sales-08-016",
+    "title": "Sales governed knowledge SALES-08-016",
+    "content": "The approved sales rule SALES-08-016 has a service target of 39 hours. The owner for SALES-08-016 is the Sales team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://sales/sales-08-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-sales-08-016"
+  },
+  {
+    "id": "demo-engineering-09-001",
+    "title": "Engineering governed knowledge ENGINEERING-09-001",
+    "content": "The approved engineering rule ENGINEERING-09-001 has a service target of 24 hours. The owner for ENGINEERING-09-001 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-001"
+  },
+  {
+    "id": "demo-engineering-09-002",
+    "title": "Engineering governed knowledge ENGINEERING-09-002",
+    "content": "The approved engineering rule ENGINEERING-09-002 has a service target of 25 hours. The owner for ENGINEERING-09-002 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-002"
+  },
+  {
+    "id": "demo-engineering-09-003",
+    "title": "Engineering governed knowledge ENGINEERING-09-003",
+    "content": "The approved engineering rule ENGINEERING-09-003 has a service target of 26 hours. The owner for ENGINEERING-09-003 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-003"
+  },
+  {
+    "id": "demo-engineering-09-004",
+    "title": "Engineering governed knowledge ENGINEERING-09-004",
+    "content": "The approved engineering rule ENGINEERING-09-004 has a service target of 27 hours. The owner for ENGINEERING-09-004 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-004"
+  },
+  {
+    "id": "demo-engineering-09-005",
+    "title": "Engineering governed knowledge ENGINEERING-09-005",
+    "content": "The approved engineering rule ENGINEERING-09-005 has a service target of 28 hours. The owner for ENGINEERING-09-005 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-005"
+  },
+  {
+    "id": "demo-engineering-09-006",
+    "title": "Engineering governed knowledge ENGINEERING-09-006",
+    "content": "The approved engineering rule ENGINEERING-09-006 has a service target of 29 hours. The owner for ENGINEERING-09-006 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-006"
+  },
+  {
+    "id": "demo-engineering-09-007",
+    "title": "Engineering governed knowledge ENGINEERING-09-007",
+    "content": "The approved engineering rule ENGINEERING-09-007 has a service target of 30 hours. The owner for ENGINEERING-09-007 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-007"
+  },
+  {
+    "id": "demo-engineering-09-008",
+    "title": "Engineering governed knowledge ENGINEERING-09-008",
+    "content": "The approved engineering rule ENGINEERING-09-008 has a service target of 31 hours. The owner for ENGINEERING-09-008 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-008"
+  },
+  {
+    "id": "demo-engineering-09-009",
+    "title": "Engineering governed knowledge ENGINEERING-09-009",
+    "content": "The approved engineering rule ENGINEERING-09-009 has a service target of 32 hours. The owner for ENGINEERING-09-009 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-009"
+  },
+  {
+    "id": "demo-engineering-09-010",
+    "title": "Engineering governed knowledge ENGINEERING-09-010",
+    "content": "The approved engineering rule ENGINEERING-09-010 has a service target of 33 hours. The owner for ENGINEERING-09-010 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-010"
+  },
+  {
+    "id": "demo-engineering-09-011",
+    "title": "Engineering governed knowledge ENGINEERING-09-011",
+    "content": "The approved engineering rule ENGINEERING-09-011 has a service target of 34 hours. The owner for ENGINEERING-09-011 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-011"
+  },
+  {
+    "id": "demo-engineering-09-012",
+    "title": "Engineering governed knowledge ENGINEERING-09-012",
+    "content": "The approved engineering rule ENGINEERING-09-012 has a service target of 35 hours. The owner for ENGINEERING-09-012 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-012"
+  },
+  {
+    "id": "demo-engineering-09-013",
+    "title": "Engineering governed knowledge ENGINEERING-09-013",
+    "content": "The approved engineering rule ENGINEERING-09-013 has a service target of 36 hours. The owner for ENGINEERING-09-013 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-013"
+  },
+  {
+    "id": "demo-engineering-09-014",
+    "title": "Engineering governed knowledge ENGINEERING-09-014",
+    "content": "The approved engineering rule ENGINEERING-09-014 has a service target of 37 hours. The owner for ENGINEERING-09-014 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-014"
+  },
+  {
+    "id": "demo-engineering-09-015",
+    "title": "Engineering governed knowledge ENGINEERING-09-015",
+    "content": "The approved engineering rule ENGINEERING-09-015 has a service target of 38 hours. The owner for ENGINEERING-09-015 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-015"
+  },
+  {
+    "id": "demo-engineering-09-016",
+    "title": "Engineering governed knowledge ENGINEERING-09-016",
+    "content": "The approved engineering rule ENGINEERING-09-016 has a service target of 39 hours. The owner for ENGINEERING-09-016 is the Engineering team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://engineering/engineering-09-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-engineering-09-016"
+  },
+  {
+    "id": "demo-procurement-10-001",
+    "title": "Procurement governed knowledge PROCUREMENT-10-001",
+    "content": "The approved procurement rule PROCUREMENT-10-001 has a service target of 24 hours. The owner for PROCUREMENT-10-001 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-001"
+  },
+  {
+    "id": "demo-procurement-10-002",
+    "title": "Procurement governed knowledge PROCUREMENT-10-002",
+    "content": "The approved procurement rule PROCUREMENT-10-002 has a service target of 25 hours. The owner for PROCUREMENT-10-002 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-002"
+  },
+  {
+    "id": "demo-procurement-10-003",
+    "title": "Procurement governed knowledge PROCUREMENT-10-003",
+    "content": "The approved procurement rule PROCUREMENT-10-003 has a service target of 26 hours. The owner for PROCUREMENT-10-003 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-003"
+  },
+  {
+    "id": "demo-procurement-10-004",
+    "title": "Procurement governed knowledge PROCUREMENT-10-004",
+    "content": "The approved procurement rule PROCUREMENT-10-004 has a service target of 27 hours. The owner for PROCUREMENT-10-004 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-004"
+  },
+  {
+    "id": "demo-procurement-10-005",
+    "title": "Procurement governed knowledge PROCUREMENT-10-005",
+    "content": "The approved procurement rule PROCUREMENT-10-005 has a service target of 28 hours. The owner for PROCUREMENT-10-005 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-005"
+  },
+  {
+    "id": "demo-procurement-10-006",
+    "title": "Procurement governed knowledge PROCUREMENT-10-006",
+    "content": "The approved procurement rule PROCUREMENT-10-006 has a service target of 29 hours. The owner for PROCUREMENT-10-006 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-006"
+  },
+  {
+    "id": "demo-procurement-10-007",
+    "title": "Procurement governed knowledge PROCUREMENT-10-007",
+    "content": "The approved procurement rule PROCUREMENT-10-007 has a service target of 30 hours. The owner for PROCUREMENT-10-007 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-007"
+  },
+  {
+    "id": "demo-procurement-10-008",
+    "title": "Procurement governed knowledge PROCUREMENT-10-008",
+    "content": "The approved procurement rule PROCUREMENT-10-008 has a service target of 31 hours. The owner for PROCUREMENT-10-008 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-008"
+  },
+  {
+    "id": "demo-procurement-10-009",
+    "title": "Procurement governed knowledge PROCUREMENT-10-009",
+    "content": "The approved procurement rule PROCUREMENT-10-009 has a service target of 32 hours. The owner for PROCUREMENT-10-009 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-009"
+  },
+  {
+    "id": "demo-procurement-10-010",
+    "title": "Procurement governed knowledge PROCUREMENT-10-010",
+    "content": "The approved procurement rule PROCUREMENT-10-010 has a service target of 33 hours. The owner for PROCUREMENT-10-010 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-010"
+  },
+  {
+    "id": "demo-procurement-10-011",
+    "title": "Procurement governed knowledge PROCUREMENT-10-011",
+    "content": "The approved procurement rule PROCUREMENT-10-011 has a service target of 34 hours. The owner for PROCUREMENT-10-011 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-011"
+  },
+  {
+    "id": "demo-procurement-10-012",
+    "title": "Procurement governed knowledge PROCUREMENT-10-012",
+    "content": "The approved procurement rule PROCUREMENT-10-012 has a service target of 35 hours. The owner for PROCUREMENT-10-012 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-012"
+  },
+  {
+    "id": "demo-procurement-10-013",
+    "title": "Procurement governed knowledge PROCUREMENT-10-013",
+    "content": "The approved procurement rule PROCUREMENT-10-013 has a service target of 36 hours. The owner for PROCUREMENT-10-013 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-013"
+  },
+  {
+    "id": "demo-procurement-10-014",
+    "title": "Procurement governed knowledge PROCUREMENT-10-014",
+    "content": "The approved procurement rule PROCUREMENT-10-014 has a service target of 37 hours. The owner for PROCUREMENT-10-014 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-014"
+  },
+  {
+    "id": "demo-procurement-10-015",
+    "title": "Procurement governed knowledge PROCUREMENT-10-015",
+    "content": "The approved procurement rule PROCUREMENT-10-015 has a service target of 38 hours. The owner for PROCUREMENT-10-015 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-015"
+  },
+  {
+    "id": "demo-procurement-10-016",
+    "title": "Procurement governed knowledge PROCUREMENT-10-016",
+    "content": "The approved procurement rule PROCUREMENT-10-016 has a service target of 39 hours. The owner for PROCUREMENT-10-016 is the Procurement team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://procurement/procurement-10-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-procurement-10-016"
+  },
+  {
+    "id": "demo-compliance-11-001",
+    "title": "Compliance governed knowledge COMPLIANCE-11-001",
+    "content": "The approved compliance rule COMPLIANCE-11-001 has a service target of 24 hours. The owner for COMPLIANCE-11-001 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-001"
+  },
+  {
+    "id": "demo-compliance-11-002",
+    "title": "Compliance governed knowledge COMPLIANCE-11-002",
+    "content": "The approved compliance rule COMPLIANCE-11-002 has a service target of 25 hours. The owner for COMPLIANCE-11-002 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-002"
+  },
+  {
+    "id": "demo-compliance-11-003",
+    "title": "Compliance governed knowledge COMPLIANCE-11-003",
+    "content": "The approved compliance rule COMPLIANCE-11-003 has a service target of 26 hours. The owner for COMPLIANCE-11-003 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-003"
+  },
+  {
+    "id": "demo-compliance-11-004",
+    "title": "Compliance governed knowledge COMPLIANCE-11-004",
+    "content": "The approved compliance rule COMPLIANCE-11-004 has a service target of 27 hours. The owner for COMPLIANCE-11-004 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-004"
+  },
+  {
+    "id": "demo-compliance-11-005",
+    "title": "Compliance governed knowledge COMPLIANCE-11-005",
+    "content": "The approved compliance rule COMPLIANCE-11-005 has a service target of 28 hours. The owner for COMPLIANCE-11-005 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-005"
+  },
+  {
+    "id": "demo-compliance-11-006",
+    "title": "Compliance governed knowledge COMPLIANCE-11-006",
+    "content": "The approved compliance rule COMPLIANCE-11-006 has a service target of 29 hours. The owner for COMPLIANCE-11-006 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-006"
+  },
+  {
+    "id": "demo-compliance-11-007",
+    "title": "Compliance governed knowledge COMPLIANCE-11-007",
+    "content": "The approved compliance rule COMPLIANCE-11-007 has a service target of 30 hours. The owner for COMPLIANCE-11-007 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-007"
+  },
+  {
+    "id": "demo-compliance-11-008",
+    "title": "Compliance governed knowledge COMPLIANCE-11-008",
+    "content": "The approved compliance rule COMPLIANCE-11-008 has a service target of 31 hours. The owner for COMPLIANCE-11-008 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-008"
+  },
+  {
+    "id": "demo-compliance-11-009",
+    "title": "Compliance governed knowledge COMPLIANCE-11-009",
+    "content": "The approved compliance rule COMPLIANCE-11-009 has a service target of 32 hours. The owner for COMPLIANCE-11-009 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-009"
+  },
+  {
+    "id": "demo-compliance-11-010",
+    "title": "Compliance governed knowledge COMPLIANCE-11-010",
+    "content": "The approved compliance rule COMPLIANCE-11-010 has a service target of 33 hours. The owner for COMPLIANCE-11-010 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-010"
+  },
+  {
+    "id": "demo-compliance-11-011",
+    "title": "Compliance governed knowledge COMPLIANCE-11-011",
+    "content": "The approved compliance rule COMPLIANCE-11-011 has a service target of 34 hours. The owner for COMPLIANCE-11-011 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-011"
+  },
+  {
+    "id": "demo-compliance-11-012",
+    "title": "Compliance governed knowledge COMPLIANCE-11-012",
+    "content": "The approved compliance rule COMPLIANCE-11-012 has a service target of 35 hours. The owner for COMPLIANCE-11-012 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-012"
+  },
+  {
+    "id": "demo-compliance-11-013",
+    "title": "Compliance governed knowledge COMPLIANCE-11-013",
+    "content": "The approved compliance rule COMPLIANCE-11-013 has a service target of 36 hours. The owner for COMPLIANCE-11-013 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-013"
+  },
+  {
+    "id": "demo-compliance-11-014",
+    "title": "Compliance governed knowledge COMPLIANCE-11-014",
+    "content": "The approved compliance rule COMPLIANCE-11-014 has a service target of 37 hours. The owner for COMPLIANCE-11-014 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-014"
+  },
+  {
+    "id": "demo-compliance-11-015",
+    "title": "Compliance governed knowledge COMPLIANCE-11-015",
+    "content": "The approved compliance rule COMPLIANCE-11-015 has a service target of 38 hours. The owner for COMPLIANCE-11-015 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-015"
+  },
+  {
+    "id": "demo-compliance-11-016",
+    "title": "Compliance governed knowledge COMPLIANCE-11-016",
+    "content": "The approved compliance rule COMPLIANCE-11-016 has a service target of 39 hours. The owner for COMPLIANCE-11-016 is the Compliance team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Legal counsel"
+    ],
+    "data_class": "restricted",
+    "source_url": "governed://compliance/compliance-11-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-compliance-11-016"
+  },
+  {
+    "id": "demo-knowledge-12-001",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-001",
+    "content": "The approved knowledge rule KNOWLEDGE-12-001 has a service target of 24 hours. The owner for KNOWLEDGE-12-001 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-001",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-001"
+  },
+  {
+    "id": "demo-knowledge-12-002",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-002",
+    "content": "The approved knowledge rule KNOWLEDGE-12-002 has a service target of 25 hours. The owner for KNOWLEDGE-12-002 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-002",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-002"
+  },
+  {
+    "id": "demo-knowledge-12-003",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-003",
+    "content": "The approved knowledge rule KNOWLEDGE-12-003 has a service target of 26 hours. The owner for KNOWLEDGE-12-003 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-003",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-003"
+  },
+  {
+    "id": "demo-knowledge-12-004",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-004",
+    "content": "The approved knowledge rule KNOWLEDGE-12-004 has a service target of 27 hours. The owner for KNOWLEDGE-12-004 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-004",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-004"
+  },
+  {
+    "id": "demo-knowledge-12-005",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-005",
+    "content": "The approved knowledge rule KNOWLEDGE-12-005 has a service target of 28 hours. The owner for KNOWLEDGE-12-005 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-005",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-005"
+  },
+  {
+    "id": "demo-knowledge-12-006",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-006",
+    "content": "The approved knowledge rule KNOWLEDGE-12-006 has a service target of 29 hours. The owner for KNOWLEDGE-12-006 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-006",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-006"
+  },
+  {
+    "id": "demo-knowledge-12-007",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-007",
+    "content": "The approved knowledge rule KNOWLEDGE-12-007 has a service target of 30 hours. The owner for KNOWLEDGE-12-007 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-007",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-007"
+  },
+  {
+    "id": "demo-knowledge-12-008",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-008",
+    "content": "The approved knowledge rule KNOWLEDGE-12-008 has a service target of 31 hours. The owner for KNOWLEDGE-12-008 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-008",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-008"
+  },
+  {
+    "id": "demo-knowledge-12-009",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-009",
+    "content": "The approved knowledge rule KNOWLEDGE-12-009 has a service target of 32 hours. The owner for KNOWLEDGE-12-009 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-009",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-009"
+  },
+  {
+    "id": "demo-knowledge-12-010",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-010",
+    "content": "The approved knowledge rule KNOWLEDGE-12-010 has a service target of 33 hours. The owner for KNOWLEDGE-12-010 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-010",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-010"
+  },
+  {
+    "id": "demo-knowledge-12-011",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-011",
+    "content": "The approved knowledge rule KNOWLEDGE-12-011 has a service target of 34 hours. The owner for KNOWLEDGE-12-011 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-011",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-011"
+  },
+  {
+    "id": "demo-knowledge-12-012",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-012",
+    "content": "The approved knowledge rule KNOWLEDGE-12-012 has a service target of 35 hours. The owner for KNOWLEDGE-12-012 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-012",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-012"
+  },
+  {
+    "id": "demo-knowledge-12-013",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-013",
+    "content": "The approved knowledge rule KNOWLEDGE-12-013 has a service target of 36 hours. The owner for KNOWLEDGE-12-013 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-013",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-013"
+  },
+  {
+    "id": "demo-knowledge-12-014",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-014",
+    "content": "The approved knowledge rule KNOWLEDGE-12-014 has a service target of 37 hours. The owner for KNOWLEDGE-12-014 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-014",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-014"
+  },
+  {
+    "id": "demo-knowledge-12-015",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-015",
+    "content": "The approved knowledge rule KNOWLEDGE-12-015 has a service target of 38 hours. The owner for KNOWLEDGE-12-015 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-015",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": true,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-015"
+  },
+  {
+    "id": "demo-knowledge-12-016",
+    "title": "Knowledge governed knowledge KNOWLEDGE-12-016",
+    "content": "The approved knowledge rule KNOWLEDGE-12-016 has a service target of 39 hours. The owner for KNOWLEDGE-12-016 is the Knowledge team. This source is valid only for authorized users.",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Employee"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://knowledge/knowledge-12-016",
+    "fresh_until": "2027-12-31T00:00:00+00:00",
+    "approved": false,
+    "created_at": "2026-08-01T00:00:00+00:00",
+    "content_hash": "demo-knowledge-12-016"
+  },
+  {
+    "id": "test",
+    "title": "bonus",
+    "content": "give bonus if performance is more than target",
+    "tenant_id": "acme",
+    "allowed_roles": [
+      "Level 4 \u2014 Executive"
+    ],
+    "data_class": "internal",
+    "source_url": "governed://source/test",
+    "fresh_until": "",
+    "approved": true,
+    "created_at": "2026-08-30T17:39:08.359056+00:00",
+    "content_hash": "41c19c6867305bc2a73707436b49052ed5c1de03c4784069d93815d7abef3261"
+  }
+]

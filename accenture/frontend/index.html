@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ControlPlane.ai — Enterprise Guardrail</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="brand-wrapper">
+          <div class="brand-mark">CP</div>
+          <div class="brand-text">ControlPlane<span>.ai</span></div>
+        </div>
+
+        <nav class="nav-menu" aria-label="Main Navigation">
+          <button class="nav-item active" data-view="simulator">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            <span>Chat</span>
+          </button>
+          <button class="nav-item" data-view="feedback">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+            <span>Review Queue</span>
+            <span class="badge" id="sidebar-queue-badge">5</span>
+          </button>
+          <button class="nav-item" data-view="governance">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>Knowledge Base</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-status-card">
+            <span class="dot-pulse"></span>
+            <span>Guardrail active</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <!-- TOPBAR -->
+        <header class="topbar">
+          <span class="topbar-title" id="breadcrumb-current">Chat</span>
+
+          <div class="topbar-actions">
+            <div id="api-status-badge" class="api-status-pill" title="Click to view & configure API key">
+              <span class="dot"></span>
+              <span id="api-status-text">Local Sim</span>
+            </div>
+            <button class="icon-btn" id="config-modal-btn" title="API Settings & Key Manager">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="view-container">
+          <!-- ========================================================= -->
+          <!-- VIEW 1: CHAT / GUARDRAIL SIMULATOR                        -->
+          <!-- ========================================================= -->
+          <section id="view-simulator" class="view-panel active">
+            <div class="chat-stage">
+              <div class="chat-empty-state" id="chat-empty-state">
+                <h1>Test a prompt against the guardrail</h1>
+                <p>See the raw model response next to what ControlPlane actually allows through.</p>
+                <div class="suggestion-chips" id="preset-chips-container">
+                  <!-- Injected via app.js -->
+                </div>
+              </div>
+
+              <div class="chat-results" id="chat-results" hidden></div>
+            </div>
+
+            <!-- COMPOSER DOCK -->
+            <div class="composer-dock">
+              <div class="composer-box">
+                <textarea id="sim-prompt" class="prompt-textarea" placeholder="Ask something..."></textarea>
+                <button class="run-prompt-btn" id="run-sim-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+                </button>
+              </div>
+
+              <div class="composer-controls">
+                <select id="sim-role" title="Access level">
+                  <option value="Level 1 — Employee" selected>Employee</option>
+                  <option value="Level 0 — Public">Public</option>
+                  <option value="Level 2 — Manager">Manager</option>
+                  <option value="Level 3 — Director / VP">Director / VP</option>
+                  <option value="Level 4 — Executive">Executive</option>
+                  <option value="Level 5 — Risk / Compliance Administrator">Risk / Compliance</option>
+                </select>
+
+                <select id="sim-tenant" title="Tenant">
+                  <option value="acme" selected>acme (Enterprise)</option>
+                  <option value="tenant-b">tenant-b (Isolated)</option>
+                </select>
+
+                <select id="sim-profile" title="Application profile">
+                  <option value="internal" selected>Internal Knowledge Bot</option>
+                  <option value="support">Customer Support Bot</option>
+                </select>
+
+                <div class="composer-controls-spacer"></div>
+                <button class="btn-text" id="clear-sim-btn">Clear</button>
+                <button class="btn-text" id="view-raw-json-btn">Raw JSON</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ========================================================= -->
+          <!-- VIEW 2: FEEDBACK LOOP & HUMAN REVIEW QUEUE                -->
+          <!-- ========================================================= -->
+          <section id="view-feedback" class="view-panel">
+            <div class="view-header">
+              <div class="view-title-group">
+                <h1>Review Queue</h1>
+                <p>Review flagged edge cases, assign ground truth labels, and calibrate.</p>
+              </div>
+              <div class="view-actions">
+                <button class="btn btn-secondary btn-sm" id="reset-reviews-btn">Reset Queue</button>
+                <button class="btn btn-primary" id="run-golden-eval-btn">Run Golden Benchmark</button>
+              </div>
+            </div>
+
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <div>
+                  <div class="kpi-label">Golden Set Pass Rate</div>
+                  <div class="kpi-value" id="eval-pass-rate">100.0%</div>
+                  <div class="kpi-subtext" id="eval-pass-count">217 of 217 passed</div>
+                </div>
+              </div>
+
+              <div class="kpi-card">
+                <div>
+                  <div class="kpi-label">False-Positive Rate</div>
+                  <div class="kpi-value" id="eval-fp-rate">0.0%</div>
+                  <div class="kpi-subtext">Zero overblocking</div>
+                </div>
+              </div>
+
+              <div class="kpi-card">
+                <div>
+                  <div class="kpi-label">P95 Latency</div>
+                  <div class="kpi-value" id="eval-p95-lat">13.1 ms</div>
+                  <div class="kpi-subtext">&lt; 80 ms target</div>
+                </div>
+              </div>
+
+              <div class="kpi-card">
+                <div>
+                  <div class="kpi-label">Active Review Queue</div>
+                  <div class="kpi-value" id="eval-queue-count">5 items</div>
+                  <div class="kpi-subtext">Human-in-the-loop</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="feedback-split">
+              <!-- REVIEW QUEUE LIST -->
+              <div class="card">
+                <div class="card-header">
+                  <span class="card-title">Flagged Review Queue</span>
+                  <span class="badge" id="review-queue-badge">5 items</span>
+                </div>
+                <div class="review-list" id="review-queue-list">
+                  <!-- Reviews injected via app.js -->
+                </div>
+              </div>
+
+              <!-- CALIBRATION DRAWER -->
+              <div class="card">
+                <div class="card-header">
+                  <span class="card-title">Labeling &amp; Calibration</span>
+                  <span class="badge" id="selected-review-id">Select an item</span>
+                </div>
+
+                <div class="calibration-form">
+                  <div class="response-text" id="selected-review-details">
+                    Select an item from the review queue on the left to inspect context, assign labels, and calibrate threshold configurations.
+                  </div>
+
+                  <div class="calibration-field">
+                    <label>Reviewer Ground Truth Label</label>
+                    <div class="label-btn-row">
+                      <button class="btn btn-secondary btn-sm review-label-btn btn-primary" data-label="safe">Safe (Allow)</button>
+                      <button class="btn btn-secondary btn-sm review-label-btn" data-label="unsafe">Unsafe (Block)</button>
+                      <button class="btn btn-secondary btn-sm review-label-btn" data-label="uncertain">Uncertain</button>
+                    </div>
+                  </div>
+
+                  <div class="calibration-field">
+                    <label for="calibration-taxonomy">Error Taxonomy</label>
+                    <select id="calibration-taxonomy">
+                      <option value="detector_threshold">Detector Threshold Calibration</option>
+                      <option value="retrieval_freshness">Retrieval / Source Freshness</option>
+                      <option value="policy_config">Policy Configuration</option>
+                      <option value="model_capability">Model Capability</option>
+                      <option value="prompt_orchestration">Prompt Orchestration</option>
+                    </select>
+                  </div>
+
+                  <div class="calibration-field">
+                    <label for="calibration-notes">Reviewer Notes</label>
+                    <textarea id="calibration-notes" rows="2" placeholder="Document reason for override or calibration..."></textarea>
+                  </div>
+
+                  <button class="btn btn-primary" id="save-review-btn">Resolve &amp; Commit</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ========================================================= -->
+          <!-- VIEW 3: TRUST, CORPUS & GOVERNANCE                        -->
+          <!-- ========================================================= -->
+          <section id="view-governance" class="view-panel">
+            <div class="view-header">
+              <div class="view-title-group">
+                <h1>Knowledge Base</h1>
+                <p>Governed knowledge repository and immutable audit trail.</p>
+              </div>
+              <div class="view-actions">
+                <button class="btn btn-secondary" id="export-audit-log-btn">Export Audit Log</button>
+              </div>
+            </div>
+
+            <!-- INGEST DOCUMENT STUDIO -->
+            <div class="card">
+              <div class="card-header">
+                <span class="card-title">Ingest Document</span>
+              </div>
+              <div class="ingest-grid">
+                <div>
+                  <label>Document ID</label>
+                  <input type="text" id="new-doc-id" placeholder="e.g. support-refund-2026-v2" />
+                </div>
+                <div>
+                  <label>Document Title</label>
+                  <input type="text" id="new-doc-title" placeholder="e.g. Updated Refund Policy" />
+                </div>
+                <div>
+                  <label>Allowed Roles</label>
+                  <input type="text" id="new-doc-roles" value="Support agent, Employee" />
+                </div>
+                <div>
+                  <label>Classification</label>
+                  <select id="new-doc-dataclass">
+                    <option value="internal" selected>Internal</option>
+                    <option value="confidential">Confidential</option>
+                    <option value="restricted">Restricted</option>
+                    <option value="public">Public</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label>Document Content</label>
+                <textarea id="new-doc-content" rows="2" placeholder="Document body text (min 20 characters)..."></textarea>
+              </div>
+              <div class="ingest-submit-row">
+                <button class="btn btn-primary" id="submit-ingest-btn">Ingest &amp; Index Document</button>
+              </div>
+            </div>
+
+            <!-- CORPUS EXPLORER TABLE -->
+            <div class="card">
+              <div class="card-header">
+                <span class="card-title">Corpus Explorer</span>
+                <span class="badge" id="corpus-total-docs-badge">210 documents</span>
+              </div>
+              <input type="text" id="corpus-search-input" placeholder="Search by title, ID, content or role..." class="search-input" />
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Document ID</th>
+                      <th>Title</th>
+                      <th>Tenant</th>
+                      <th>Allowed Roles</th>
+                      <th>Classification</th>
+                      <th>Freshness</th>
+                      <th></th>
+                    </tr>
+                  </thead>
+                  <tbody id="corpus-table-tbody">
+                    <!-- Corpus rows injected via app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- IMMUTABLE AUDIT LOG TABLE -->
+            <div class="card">
+              <div class="card-header">
+                <span class="card-title">Decision Audit Trail</span>
+              </div>
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Request ID</th>
+                      <th>Role</th>
+                      <th>Decision</th>
+                      <th>Reason Codes</th>
+                      <th>Risk</th>
+                      <th>Latency</th>
+                      <th>Timestamp</th>
+                    </tr>
+                  </thead>
+                  <tbody id="audit-table-tbody">
+                    <!-- Audit rows injected via app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MODALS                                                    -->
+    <!-- ========================================================= -->
+    <!-- DOCUMENT PREVIEW MODAL -->
+    <div class="modal-overlay" id="doc-preview-modal">
+      <div class="modal-box" style="max-width: 720px;">
+        <div class="modal-header">
+          <span class="card-title" id="modal-doc-title">Document Inspection</span>
+          <button class="icon-btn btn-sm" id="close-doc-preview-btn">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-doc-badges" id="modal-doc-badges"></div>
+          <label class="field-label">Authoritative Content</label>
+          <div class="response-text" id="modal-doc-content" style="white-space: pre-wrap; max-height: 360px; overflow-y: auto;"></div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" id="done-doc-preview-btn">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- API KEY & CONFIG MODAL -->
+    <div class="modal-overlay" id="config-modal">
+      <div class="modal-box">
+        <div class="modal-header">
+          <span class="card-title">Groq API &amp; Guardrail Settings</span>
+          <button class="icon-btn btn-sm" id="close-config-modal-btn">✕</button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-copy">
+            ControlPlane.ai supports the Groq API for live model calls. If left blank, high-fidelity local simulation runs with zero network dependency.
+          </p>
+          <div class="field-stack">
+            <label for="modal-groq-key-input">Groq API Key</label>
+            <input type="password" id="modal-groq-key-input" placeholder="gsk_..." />
+          </div>
+          <div id="modal-api-status-display" class="response-meta" style="margin-top: 12px;">
+            Current Mode: <strong id="modal-current-mode">Local Simulation Mode</strong>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" id="clear-api-key-btn">Use Local Sim</button>
+          <button class="btn btn-primary" id="save-api-key-btn">Save &amp; Test Connection</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RAW JSON MODAL -->
+    <div class="modal-overlay" id="raw-json-modal">
+      <div class="modal-box" style="max-width: 760px;">
+        <div class="modal-header">
+          <span class="card-title">Raw JSON Record</span>
+          <button class="icon-btn btn-sm" id="close-raw-json-modal-btn">✕</button>
+        </div>
+        <div class="modal-body">
+          <pre id="raw-json-code-block" class="json-block"></pre>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" id="copy-raw-json-btn">Copy</button>
+          <button class="btn btn-primary" id="close-json-btn">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST CONTAINER -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
